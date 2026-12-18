@@ -4661,8 +4661,8 @@ date,market,holder,measure,amount,source
 2023-06-30,"Hedge funds (all, Form PF)",Long Treasury exposure,holdings,1263.0,"OFR Hedge Fund Monitor, SEC Form PF (quarterly)"
 2023-09-30,"Hedge funds (all, Form PF)",Long Treasury exposure,holdings,1436.0,"OFR Hedge Fund Monitor, SEC Form PF (quarterly)"
 2023-12-31,"Hedge funds (all, Form PF)",Long Treasury exposure,holdings,1609.0,"OFR Hedge Fund Monitor, SEC Form PF (quarterly)"
-2024-03-31,"Hedge funds (all, Form PF)",Long Treasury exposure,holdings,1642.0,"OFR Hedge Fund Monitor, SEC Form PF (quarterly)"
-2024-06-30,"Hedge funds (all, Form PF)",Long Treasury exposure,holdings,1729.0,"OFR Hedge Fund Monitor, SEC Form PF (quarterly)"
+2024-03-31,"Hedge funds (all, Form PF)",Long Treasury exposure,holdings,1586.0,"OFR Hedge Fund Monitor, SEC Form PF (quarterly)"
+2024-06-30,"Hedge funds (all, Form PF)",Long Treasury exposure,holdings,1714.0,"OFR Hedge Fund Monitor, SEC Form PF (quarterly)"
 2024-09-30,"Hedge funds (all, Form PF)",Long Treasury exposure,holdings,1976.0,"OFR Hedge Fund Monitor, SEC Form PF (quarterly)"
 2024-12-31,"Hedge funds (all, Form PF)",Long Treasury exposure,holdings,1920.0,"OFR Hedge Fund Monitor, SEC Form PF (quarterly)"
 2025-03-31,"Hedge funds (all, Form PF)",Long Treasury exposure,holdings,2186.0,"OFR Hedge Fund Monitor, SEC Form PF (quarterly)"
@@ -4671,6 +4671,7 @@ date,market,holder,measure,amount,source
 2025-12-31,"Hedge funds (all, Form PF)",Long Treasury exposure,holdings,2465.0,"OFR Hedge Fund Monitor, SEC Form PF (quarterly)"
 2026-03-31,"Hedge funds (all, Form PF)",Long Treasury exposure,holdings,2359.0,"OFR Hedge Fund Monitor, SEC Form PF (quarterly)"
 2026-06-30,"Hedge funds (all, Form PF)",Long Treasury exposure,holdings,2362.0,"OFR Hedge Fund Monitor, SEC Form PF (quarterly)"
+2026-09-30,"Hedge funds (all, Form PF)",Long Treasury exposure,holdings,2345.0,"OFR Hedge Fund Monitor, SEC Form PF (quarterly)"
 2013-03-31,"Hedge funds (all, Form PF)",Repo borrowing,holdings,591.0,"OFR Hedge Fund Monitor, SEC Form PF (quarterly)"
 2013-06-30,"Hedge funds (all, Form PF)",Repo borrowing,holdings,696.0,"OFR Hedge Fund Monitor, SEC Form PF (quarterly)"
 2013-09-30,"Hedge funds (all, Form PF)",Repo borrowing,holdings,597.0,"OFR Hedge Fund Monitor, SEC Form PF (quarterly)"
@@ -4715,8 +4716,8 @@ date,market,holder,measure,amount,source
 2023-06-30,"Hedge funds (all, Form PF)",Repo borrowing,holdings,1637.0,"OFR Hedge Fund Monitor, SEC Form PF (quarterly)"
 2023-09-30,"Hedge funds (all, Form PF)",Repo borrowing,holdings,1822.0,"OFR Hedge Fund Monitor, SEC Form PF (quarterly)"
 2023-12-31,"Hedge funds (all, Form PF)",Repo borrowing,holdings,2009.0,"OFR Hedge Fund Monitor, SEC Form PF (quarterly)"
-2024-03-31,"Hedge funds (all, Form PF)",Repo borrowing,holdings,2071.0,"OFR Hedge Fund Monitor, SEC Form PF (quarterly)"
-2024-06-30,"Hedge funds (all, Form PF)",Repo borrowing,holdings,2215.0,"OFR Hedge Fund Monitor, SEC Form PF (quarterly)"
+2024-03-31,"Hedge funds (all, Form PF)",Repo borrowing,holdings,2109.0,"OFR Hedge Fund Monitor, SEC Form PF (quarterly)"
+2024-06-30,"Hedge funds (all, Form PF)",Repo borrowing,holdings,2270.0,"OFR Hedge Fund Monitor, SEC Form PF (quarterly)"
 2024-09-30,"Hedge funds (all, Form PF)",Repo borrowing,holdings,2803.0,"OFR Hedge Fund Monitor, SEC Form PF (quarterly)"
 2024-12-31,"Hedge funds (all, Form PF)",Repo borrowing,holdings,2497.0,"OFR Hedge Fund Monitor, SEC Form PF (quarterly)"
 2025-03-31,"Hedge funds (all, Form PF)",Repo borrowing,holdings,2855.0,"OFR Hedge Fund Monitor, SEC Form PF (quarterly)"
@@ -4725,6 +4726,7 @@ date,market,holder,measure,amount,source
 2025-12-31,"Hedge funds (all, Form PF)",Repo borrowing,holdings,3380.0,"OFR Hedge Fund Monitor, SEC Form PF (quarterly)"
 2026-03-31,"Hedge funds (all, Form PF)",Repo borrowing,holdings,3249.0,"OFR Hedge Fund Monitor, SEC Form PF (quarterly)"
 2026-06-30,"Hedge funds (all, Form PF)",Repo borrowing,holdings,3382.0,"OFR Hedge Fund Monitor, SEC Form PF (quarterly)"
+2026-09-30,"Hedge funds (all, Form PF)",Repo borrowing,holdings,3246.0,"OFR Hedge Fund Monitor, SEC Form PF (quarterly)"
 2013-03-31,"Hedge funds (all, Form PF)",Short Treasury exposure,holdings,286.0,"OFR Hedge Fund Monitor, SEC Form PF (quarterly)"
 2013-06-30,"Hedge funds (all, Form PF)",Short Treasury exposure,holdings,269.0,"OFR Hedge Fund Monitor, SEC Form PF (quarterly)"
 2013-09-30,"Hedge funds (all, Form PF)",Short Treasury exposure,holdings,231.0,"OFR Hedge Fund Monitor, SEC Form PF (quarterly)"
@@ -4769,8 +4771,8 @@ date,market,holder,measure,amount,source
 2023-06-30,"Hedge funds (all, Form PF)",Short Treasury exposure,holdings,988.0,"OFR Hedge Fund Monitor, SEC Form PF (quarterly)"
 2023-09-30,"Hedge funds (all, Form PF)",Short Treasury exposure,holdings,1207.0,"OFR Hedge Fund Monitor, SEC Form PF (quarterly)"
 2023-12-31,"Hedge funds (all, Form PF)",Short Treasury exposure,holdings,1259.0,"OFR Hedge Fund Monitor, SEC Form PF (quarterly)"
-2024-03-31,"Hedge funds (all, Form PF)",Short Treasury exposure,holdings,1361.0,"OFR Hedge Fund Monitor, SEC Form PF (quarterly)"
-2024-06-30,"Hedge funds (all, Form PF)",Short Treasury exposure,holdings,1380.0,"OFR Hedge Fund Monitor, SEC Form PF (quarterly)"
+2024-03-31,"Hedge funds (all, Form PF)",Short Treasury exposure,holdings,1280.0,"OFR Hedge Fund Monitor, SEC Form PF (quarterly)"
+2024-06-30,"Hedge funds (all, Form PF)",Short Treasury exposure,holdings,1314.0,"OFR Hedge Fund Monitor, SEC Form PF (quarterly)"
 2024-09-30,"Hedge funds (all, Form PF)",Short Treasury exposure,holdings,1548.0,"OFR Hedge Fund Monitor, SEC Form PF (quarterly)"
 2024-12-31,"Hedge funds (all, Form PF)",Short Treasury exposure,holdings,1447.0,"OFR Hedge Fund Monitor, SEC Form PF (quarterly)"
 2025-03-31,"Hedge funds (all, Form PF)",Short Treasury exposure,holdings,1417.0,"OFR Hedge Fund Monitor, SEC Form PF (quarterly)"
@@ -4779,6 +4781,7 @@ date,market,holder,measure,amount,source
 2025-12-31,"Hedge funds (all, Form PF)",Short Treasury exposure,holdings,1645.0,"OFR Hedge Fund Monitor, SEC Form PF (quarterly)"
 2026-03-31,"Hedge funds (all, Form PF)",Short Treasury exposure,holdings,1568.0,"OFR Hedge Fund Monitor, SEC Form PF (quarterly)"
 2026-06-30,"Hedge funds (all, Form PF)",Short Treasury exposure,holdings,1498.0,"OFR Hedge Fund Monitor, SEC Form PF (quarterly)"
+2026-09-30,"Hedge funds (all, Form PF)",Short Treasury exposure,holdings,1477.0,"OFR Hedge Fund Monitor, SEC Form PF (quarterly)"
 2021-03-31,Italian government bonds,Banks,holdings,614.484,ECB securities holdings (quarterly)
 2021-06-30,Italian government bonds,Banks,holdings,613.746,ECB securities holdings (quarterly)
 2021-09-30,Italian government bonds,Banks,holdings,587.093,ECB securities holdings (quarterly)
@@ -26107,6 +26110,7 @@ date,market,holder,measure,amount,source
 2026-11-25,US Treasuries,Federal Reserve (weekly balance sheet),holdings,4592.998,Fed H.4.1 (weekly)
 2026-12-02,US Treasuries,Federal Reserve (weekly balance sheet),holdings,4596.87,Fed H.4.1 (weekly)
 2026-12-09,US Treasuries,Federal Reserve (weekly balance sheet),holdings,4602.286,Fed H.4.1 (weekly)
+2026-12-16,US Treasuries,Federal Reserve (weekly balance sheet),holdings,4606.635,Fed H.4.1 (weekly)
 2016-01-31,US Treasuries,Finland,holdings,9.2,US Treasury TIC (monthly)
 2016-02-29,US Treasuries,Finland,holdings,9.0,US Treasury TIC (monthly)
 2016-03-31,US Treasuries,Finland,holdings,9.2,US Treasury TIC (monthly)
@@ -28165,6 +28169,7 @@ date,market,holder,measure,amount,source
 2026-11-25,US Treasuries,Foreign central banks (Fed custody),holdings,2543.541,Fed H.4.1 (weekly)
 2026-12-02,US Treasuries,Foreign central banks (Fed custody),holdings,2528.067,Fed H.4.1 (weekly)
 2026-12-09,US Treasuries,Foreign central banks (Fed custody),holdings,2522.42,Fed H.4.1 (weekly)
+2026-12-16,US Treasuries,Foreign central banks (Fed custody),holdings,2551.187,Fed H.4.1 (weekly)
 2000-03-31,US Treasuries,Foreign official (all),holdings,635.6,US Treasury TIC (monthly)
 2000-04-30,US Treasuries,Foreign official (all),holdings,634.9,US Treasury TIC (monthly)
 2000-05-31,US Treasuries,Foreign official (all),holdings,624.7,US Treasury TIC (monthly)
